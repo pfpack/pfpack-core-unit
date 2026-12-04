@@ -7,7 +7,7 @@ partial class UnitExtensions
     public static Func<Task<Unit>> AsFuncAsync(
         this Func<Task> funcAsync)
     {
-        _ = funcAsync ?? throw new ArgumentNullException(nameof(funcAsync));
+        ArgumentNullException.ThrowIfNull(funcAsync);
 
         return async () =>
         {
@@ -21,7 +21,7 @@ partial class UnitExtensions
     public static Func<T, Task<Unit>> AsFuncAsync<T>(
         this Func<T, Task> funcAsync)
     {
-        _ = funcAsync ?? throw new ArgumentNullException(nameof(funcAsync));
+        ArgumentNullException.ThrowIfNull(funcAsync);
 
         return async (arg) =>
         {
@@ -36,7 +36,7 @@ partial class UnitExtensions
     public static Func<T1, T2, Task<Unit>> AsFuncAsync<T1, T2>(
         this Func<T1, T2, Task> funcAsync)
     {
-        _ = funcAsync ?? throw new ArgumentNullException(nameof(funcAsync));
+        ArgumentNullException.ThrowIfNull(funcAsync);
 
         return async (arg1, arg2) =>
         {
@@ -51,7 +51,7 @@ partial class UnitExtensions
     public static Func<T1, T2, T3, Task<Unit>> AsFuncAsync<T1, T2, T3>(
         this Func<T1, T2, T3, Task> funcAsync)
     {
-        _ = funcAsync ?? throw new ArgumentNullException(nameof(funcAsync));
+        ArgumentNullException.ThrowIfNull(funcAsync);
 
         return async (arg1, arg2, arg3) =>
         {
@@ -66,7 +66,7 @@ partial class UnitExtensions
     public static Func<T1, T2, T3, T4, Task<Unit>> AsFuncAsync<T1, T2, T3, T4>(
         this Func<T1, T2, T3, T4, Task> funcAsync)
     {
-        _ = funcAsync ?? throw new ArgumentNullException(nameof(funcAsync));
+        ArgumentNullException.ThrowIfNull(funcAsync);
 
         return async (arg1, arg2, arg3, arg4) =>
         {
@@ -81,7 +81,7 @@ partial class UnitExtensions
     public static Func<T1, T2, T3, T4, T5, Task<Unit>> AsFuncAsync<T1, T2, T3, T4, T5>(
         this Func<T1, T2, T3, T4, T5, Task> funcAsync)
     {
-        _ = funcAsync ?? throw new ArgumentNullException(nameof(funcAsync));
+        ArgumentNullException.ThrowIfNull(funcAsync);
 
         return async (arg1, arg2, arg3, arg4, arg5) =>
         {
@@ -96,7 +96,7 @@ partial class UnitExtensions
     public static Func<T1, T2, T3, T4, T5, T6, Task<Unit>> AsFuncAsync<T1, T2, T3, T4, T5, T6>(
         this Func<T1, T2, T3, T4, T5, T6, Task> funcAsync)
     {
-        _ = funcAsync ?? throw new ArgumentNullException(nameof(funcAsync));
+        ArgumentNullException.ThrowIfNull(funcAsync);
 
         return async (arg1, arg2, arg3, arg4, arg5, arg6) =>
         {
@@ -111,7 +111,7 @@ partial class UnitExtensions
     public static Func<T1, T2, T3, T4, T5, T6, T7, Task<Unit>> AsFuncAsync<T1, T2, T3, T4, T5, T6, T7>(
         this Func<T1, T2, T3, T4, T5, T6, T7, Task> funcAsync)
     {
-        _ = funcAsync ?? throw new ArgumentNullException(nameof(funcAsync));
+        ArgumentNullException.ThrowIfNull(funcAsync);
 
         return async (arg1, arg2, arg3, arg4, arg5, arg6, arg7) =>
         {
@@ -126,7 +126,7 @@ partial class UnitExtensions
     public static Func<T1, T2, T3, T4, T5, T6, T7, T8, Task<Unit>> AsFuncAsync<T1, T2, T3, T4, T5, T6, T7, T8>(
         this Func<T1, T2, T3, T4, T5, T6, T7, T8, Task> funcAsync)
     {
-        _ = funcAsync ?? throw new ArgumentNullException(nameof(funcAsync));
+        ArgumentNullException.ThrowIfNull(funcAsync);
 
         return async (arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8) =>
         {
@@ -141,7 +141,7 @@ partial class UnitExtensions
     public static Func<T1, T2, T3, T4, T5, T6, T7, T8, T9, Task<Unit>> AsFuncAsync<T1, T2, T3, T4, T5, T6, T7, T8, T9>(
         this Func<T1, T2, T3, T4, T5, T6, T7, T8, T9, Task> funcAsync)
     {
-        _ = funcAsync ?? throw new ArgumentNullException(nameof(funcAsync));
+        ArgumentNullException.ThrowIfNull(funcAsync);
 
         return async (arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9) =>
         {
@@ -156,7 +156,7 @@ partial class UnitExtensions
     public static Func<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, Task<Unit>> AsFuncAsync<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10>(
         this Func<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, Task> funcAsync)
     {
-        _ = funcAsync ?? throw new ArgumentNullException(nameof(funcAsync));
+        ArgumentNullException.ThrowIfNull(funcAsync);
 
         return async (arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10) =>
         {
@@ -171,7 +171,7 @@ partial class UnitExtensions
     public static Func<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, Task<Unit>> AsFuncAsync<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11>(
         this Func<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, Task> funcAsync)
     {
-        _ = funcAsync ?? throw new ArgumentNullException(nameof(funcAsync));
+        ArgumentNullException.ThrowIfNull(funcAsync);
 
         return async (arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11) =>
         {
@@ -186,7 +186,7 @@ partial class UnitExtensions
     public static Func<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, Task<Unit>> AsFuncAsync<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12>(
         this Func<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, Task> funcAsync)
     {
-        _ = funcAsync ?? throw new ArgumentNullException(nameof(funcAsync));
+        ArgumentNullException.ThrowIfNull(funcAsync);
 
         return async (arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12) =>
         {
@@ -201,7 +201,7 @@ partial class UnitExtensions
     public static Func<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, Task<Unit>> AsFuncAsync<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13>(
         this Func<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, Task> funcAsync)
     {
-        _ = funcAsync ?? throw new ArgumentNullException(nameof(funcAsync));
+        ArgumentNullException.ThrowIfNull(funcAsync);
 
         return async (arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13) =>
         {
@@ -216,7 +216,7 @@ partial class UnitExtensions
     public static Func<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, Task<Unit>> AsFuncAsync<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14>(
         this Func<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, Task> funcAsync)
     {
-        _ = funcAsync ?? throw new ArgumentNullException(nameof(funcAsync));
+        ArgumentNullException.ThrowIfNull(funcAsync);
 
         return async (arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14) =>
         {
@@ -231,7 +231,7 @@ partial class UnitExtensions
     public static Func<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, Task<Unit>> AsFuncAsync<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15>(
         this Func<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, Task> funcAsync)
     {
-        _ = funcAsync ?? throw new ArgumentNullException(nameof(funcAsync));
+        ArgumentNullException.ThrowIfNull(funcAsync);
 
         return async (arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14, arg15) =>
         {
@@ -246,7 +246,7 @@ partial class UnitExtensions
     public static Func<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16, Task<Unit>> AsFuncAsync<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16>(
         this Func<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16, Task> funcAsync)
     {
-        _ = funcAsync ?? throw new ArgumentNullException(nameof(funcAsync));
+        ArgumentNullException.ThrowIfNull(funcAsync);
 
         return async (arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14, arg15, arg16) =>
         {
