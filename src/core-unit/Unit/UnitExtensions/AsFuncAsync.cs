@@ -12,7 +12,7 @@ partial class UnitExtensions
         return async () =>
         {
             await funcAsync.Invoke()
-            .ConfigureAwait(AwaitOptions);
+            .ConfigureAwait(AwaitOptions.Task);
 
             return default;
         };
@@ -27,7 +27,7 @@ partial class UnitExtensions
         {
             await funcAsync.Invoke(
                 arg)
-            .ConfigureAwait(AwaitOptions);
+            .ConfigureAwait(AwaitOptions.Task);
 
             return default;
         };
@@ -42,7 +42,7 @@ partial class UnitExtensions
         {
             await funcAsync.Invoke(
                 arg1, arg2)
-            .ConfigureAwait(AwaitOptions);
+            .ConfigureAwait(AwaitOptions.Task);
 
             return default;
         };
@@ -57,7 +57,7 @@ partial class UnitExtensions
         {
             await funcAsync.Invoke(
                 arg1, arg2, arg3)
-            .ConfigureAwait(AwaitOptions);
+            .ConfigureAwait(AwaitOptions.Task);
 
             return default;
         };
@@ -72,7 +72,7 @@ partial class UnitExtensions
         {
             await funcAsync.Invoke(
                 arg1, arg2, arg3, arg4)
-            .ConfigureAwait(AwaitOptions);
+            .ConfigureAwait(AwaitOptions.Task);
 
             return default;
         };
@@ -87,7 +87,7 @@ partial class UnitExtensions
         {
             await funcAsync.Invoke(
                 arg1, arg2, arg3, arg4, arg5)
-            .ConfigureAwait(AwaitOptions);
+            .ConfigureAwait(AwaitOptions.Task);
 
             return default;
         };
@@ -102,7 +102,7 @@ partial class UnitExtensions
         {
             await funcAsync.Invoke(
                 arg1, arg2, arg3, arg4, arg5, arg6)
-            .ConfigureAwait(AwaitOptions);
+            .ConfigureAwait(AwaitOptions.Task);
 
             return default;
         };
@@ -117,7 +117,7 @@ partial class UnitExtensions
         {
             await funcAsync.Invoke(
                 arg1, arg2, arg3, arg4, arg5, arg6, arg7)
-            .ConfigureAwait(AwaitOptions);
+            .ConfigureAwait(AwaitOptions.Task);
 
             return default;
         };
@@ -132,7 +132,7 @@ partial class UnitExtensions
         {
             await funcAsync.Invoke(
                 arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8)
-            .ConfigureAwait(AwaitOptions);
+            .ConfigureAwait(AwaitOptions.Task);
 
             return default;
         };
@@ -147,7 +147,7 @@ partial class UnitExtensions
         {
             await funcAsync.Invoke(
                 arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9)
-            .ConfigureAwait(AwaitOptions);
+            .ConfigureAwait(AwaitOptions.Task);
 
             return default;
         };
@@ -162,7 +162,7 @@ partial class UnitExtensions
         {
             await funcAsync.Invoke(
                 arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10)
-            .ConfigureAwait(AwaitOptions);
+            .ConfigureAwait(AwaitOptions.Task);
 
             return default;
         };
@@ -177,7 +177,7 @@ partial class UnitExtensions
         {
             await funcAsync.Invoke(
                 arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11)
-            .ConfigureAwait(AwaitOptions);
+            .ConfigureAwait(AwaitOptions.Task);
 
             return default;
         };
@@ -192,7 +192,7 @@ partial class UnitExtensions
         {
             await funcAsync.Invoke(
                 arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12)
-            .ConfigureAwait(AwaitOptions);
+            .ConfigureAwait(AwaitOptions.Task);
 
             return default;
         };
@@ -207,7 +207,7 @@ partial class UnitExtensions
         {
             await funcAsync.Invoke(
                 arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13)
-            .ConfigureAwait(AwaitOptions);
+            .ConfigureAwait(AwaitOptions.Task);
 
             return default;
         };
@@ -222,7 +222,7 @@ partial class UnitExtensions
         {
             await funcAsync.Invoke(
                 arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14)
-            .ConfigureAwait(AwaitOptions);
+            .ConfigureAwait(AwaitOptions.Task);
 
             return default;
         };
@@ -237,7 +237,7 @@ partial class UnitExtensions
         {
             await funcAsync.Invoke(
                 arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14, arg15)
-            .ConfigureAwait(AwaitOptions);
+            .ConfigureAwait(AwaitOptions.Task);
 
             return default;
         };
@@ -252,7 +252,7 @@ partial class UnitExtensions
         {
             await funcAsync.Invoke(
                 arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14, arg15, arg16)
-            .ConfigureAwait(AwaitOptions);
+            .ConfigureAwait(AwaitOptions.Task);
 
             return default;
         };
