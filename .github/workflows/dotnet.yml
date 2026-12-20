@@ -12,6 +12,10 @@ jobs:
 
     runs-on: ubuntu-latest
 
+    permissions:
+      id-token: write
+      contents: read
+
     steps:
     - uses: actions/checkout@v7
     - name: Setup dotnet
@@ -63,10 +67,17 @@ jobs:
 
     # Push
 
+    - name: NuGet Login (OIDC)
+      if: github.event_name == 'release'
+      uses: NuGet/login@v1
+      id: auth
+      with:
+        user: andreise
+
     - name: Push Packages
-      if: ${{ github.event_name == 'release' }}
+      if: github.event_name == 'release'
       run: >
-        dotnet nuget push "../../../nuget/*.nupkg"
+        dotnet nuget push ~/nuget/*.nupkg
         --source https://api.nuget.org/v3/index.json
-        --api-key ${{ secrets.NuGetSourcePassword }}
+        --api-key ${{ steps.auth.outputs.NUGET_API_KEY }}
         --skip-duplicate
