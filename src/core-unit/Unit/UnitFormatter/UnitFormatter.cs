@@ -14,4 +14,8 @@ internal static partial class UnitFormatter
             [] or ['G' or 'g'] => ['U', 'X'],
             _ => format
         };
+
+    private static FormatException CreateUnexpectedFormatException(ReadOnlySpan<char> format)
+        =>
+        new($"An unexpected format specifier (\"{format}\").");
 }

@@ -18,6 +18,6 @@ partial class UnitFormatter
 
             var unexpected
             =>
-            throw new FormatException($"An unexpected format specifier (\"{unexpected}\").")
+            throw CreateUnexpectedFormatException(unexpected)
         };
 }
