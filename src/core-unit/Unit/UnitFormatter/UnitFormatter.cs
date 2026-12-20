@@ -15,7 +15,7 @@ internal static partial class UnitFormatter
             _ => format
         };
 
-    private static FormatException CreateUnexpectedFormatException(ReadOnlySpan<char> format)
+    private static FormatException CreateUnexpectedFormatException(scoped ReadOnlySpan<char> format)
         =>
         new($"An unexpected format specifier (\"{format}\").");
 }
