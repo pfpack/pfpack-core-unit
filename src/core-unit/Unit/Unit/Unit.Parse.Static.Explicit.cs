@@ -4,7 +4,7 @@ partial struct Unit
 {
     static Unit IParsable<Unit>.Parse(string s, IFormatProvider? provider)
     {
-        _ = s ?? throw new ArgumentNullException(nameof(s));
+        ArgumentNullException.ThrowIfNull(s);
         return default;
     }
 

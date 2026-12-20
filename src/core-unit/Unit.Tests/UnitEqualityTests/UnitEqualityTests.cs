@@ -1,5 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
 using Xunit;
 
 namespace PrimeFuncPack.Core.Tests;
@@ -9,8 +8,8 @@ public static class UnitEqualityTests
     [Fact]
     public static void EqualityOperator_ExpectTrue()
     {
-        Unit left = default;
-        Unit right = default;
+        Unit left = new();
+        Unit right = new();
         var actual = left == right;
         Assert.True(actual);
     }
@@ -18,8 +17,8 @@ public static class UnitEqualityTests
     [Fact]
     public static void InequalityOperator_ExpectFalse()
     {
-        Unit left = default;
-        Unit right = default;
+        Unit left = new();
+        Unit right = new();
         var actual = left != right;
         Assert.False(actual);
     }
@@ -27,8 +26,8 @@ public static class UnitEqualityTests
     [Fact]
     public static void EqualsStatic_ExpectTrue()
     {
-        Unit left = default;
-        Unit right = default;
+        Unit left = new();
+        Unit right = new();
         var actual = Unit.Equals(left, right);
         Assert.True(actual);
     }
@@ -36,8 +35,8 @@ public static class UnitEqualityTests
     [Fact]
     public static void Equals_ExpectTrue()
     {
-        Unit source = default;
-        Unit other = default;
+        Unit source = new();
+        Unit other = new();
         var actual = source.Equals(other);
         Assert.True(actual);
     }
@@ -61,25 +60,32 @@ public static class UnitEqualityTests
     }
 
     [Fact]
-    public static void GetHashCode_ExpectConsistent()
+    public static void GetHashCode_DifferentInstances_ExpectEqual()
     {
-        Unit first = default;
-        Unit second = default;
+        Unit first = new();
+        Unit second = new();
         var firstActual = first.GetHashCode();
         var secondActual = second.GetHashCode();
-        Assert.True(firstActual == secondActual);
+        Assert.StrictEqual(firstActual, secondActual);
+    }
+
+
+    [Fact]
+    public static void GetHashCode_SameInstance_ExpectEqual()
+    {
+        Unit source = default;
+        var firstActual = source.GetHashCode();
+        var secondActual = source.GetHashCode();
+        Assert.StrictEqual(firstActual, secondActual);
     }
 
     [Fact]
-    public static void GetHashCode_ExpectValueBasedOnEqualityContract()
+    public static void GetHashCode_ExpectZero()
     {
-        var expected = HashCode.Combine(
-            EqualityComparer<Type>.Default.GetHashCode(typeof(Unit)));
-
         Unit source = default;
         var actual = source.GetHashCode();
 
-        Assert.StrictEqual(expected, actual);
+        Assert.StrictEqual(0, actual);
     }
 
     public static TheoryData<object?> EqualsObject_NotUnitCases
