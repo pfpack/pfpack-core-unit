@@ -4,7 +4,7 @@ using System.Text.Json;
 using System.Text.Json.Nodes;
 using Xunit;
 
-namespace PrimeFuncPack.Core.Tests;
+namespace Pfpack.Core.Tests;
 
 partial class UnitSerializationTests
 {

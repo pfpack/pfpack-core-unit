@@ -1,7 +1,7 @@
 ﻿using System.Text;
 using Xunit;
 
-namespace PrimeFuncPack.Core.Tests;
+namespace Pfpack.Core.Tests;
 
 partial class UnitFormatTests
 {

@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using Xunit;
 
-namespace PrimeFuncPack.Core.Tests;
+namespace Pfpack.Core.Tests;
 
 public static partial class UnitParseTests
 {

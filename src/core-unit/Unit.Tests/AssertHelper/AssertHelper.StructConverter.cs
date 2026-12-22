@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Runtime.InteropServices;
 
-namespace PrimeFuncPack.Core.Tests;
+namespace Pfpack.Core.Tests;
 
 partial class AssertHelper
 {

@@ -2,7 +2,7 @@
 using System.Threading.Tasks;
 using Xunit;
 
-namespace PrimeFuncPack.Core.Tests;
+namespace Pfpack.Core.Tests;
 
 partial class UnitExtensionsAsFuncTests
 {
