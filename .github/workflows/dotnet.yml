@@ -1,4 +1,4 @@
-name: PrimeFuncPack Core.Unit
+name: Pfpack Core.Unit
 
 on:
   push:

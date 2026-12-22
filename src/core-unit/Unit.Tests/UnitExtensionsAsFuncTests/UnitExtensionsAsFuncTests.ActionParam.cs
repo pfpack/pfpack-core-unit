@@ -1,4 +1,4 @@
-﻿namespace PrimeFuncPack.Core.Tests;
+﻿namespace Pfpack.Core.Tests;
 
 partial class UnitExtensionsAsFuncTests
 {

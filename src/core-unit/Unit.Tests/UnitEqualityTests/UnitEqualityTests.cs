@@ -1,7 +1,7 @@
 ﻿using System;
 using Xunit;
 
-namespace PrimeFuncPack.Core.Tests;
+namespace Pfpack.Core.Tests;
 
 public static class UnitEqualityTests
 {

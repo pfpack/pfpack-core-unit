@@ -13,8 +13,8 @@
     <UseMicrosoftTestingPlatformRunner>true</UseMicrosoftTestingPlatformRunner>
     <Authors>Andrei Sergeev, Pavel Moskovoy</Authors>
     <Copyright>Copyright © 2020-2026 Andrei Sergeev, Pavel Moskovoy</Copyright>
-    <RootNamespace>PrimeFuncPack.Core.Tests</RootNamespace>
-    <AssemblyName>PrimeFuncPack.Core.Unit.Tests</AssemblyName>
+    <RootNamespace>Pfpack.Core.Tests</RootNamespace>
+    <AssemblyName>Pfpack.Core.Unit.Tests</AssemblyName>
   </PropertyGroup>
 
   <ItemGroup>
