@@ -18,7 +18,7 @@
     <Description>Pfpack Core.Unit is a core library for .NET consisting of Unit type targeted for use in functional programming.</Description>
     <RootNamespace>System</RootNamespace>
     <AssemblyName>Pfpack.Core.Unit</AssemblyName>
-    <Version>5.0.0-preview.2</Version>
+    <Version>5.0.0-rc.1</Version>
   </PropertyGroup>
 
   <ItemGroup>
