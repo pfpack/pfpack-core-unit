@@ -3,8 +3,15 @@
 partial class UnitFormatter
 {
     internal static ReadOnlySpan<byte> FormatToUtf8(scoped ReadOnlySpan<char> format)
-        =>
-        NormalizeFormat(format) switch
+    {
+        // IFormattable requires supporting the default and general formats
+        // Normalize both to the Unit Canonical Extended format
+        if (format is [] or ['G' or 'g'])
+        {
+            format = ['U', 'X'];
+        }
+
+        return format switch
         {
             // Unit Canonical, JSON object, and Empty formats
             ['U' or 'u'] => "()"u8,
@@ -20,4 +27,5 @@ partial class UnitFormatter
             =>
             throw CreateUnexpectedFormatException(unexpected)
         };
+    }
 }

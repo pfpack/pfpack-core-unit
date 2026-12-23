@@ -34,7 +34,6 @@ internal sealed class UnitJsonConverter : JsonConverter<Unit>
         writer.WriteEndObject();
     }
 
-    [MethodImpl(MethodImplOptions.AggressiveInlining)]
     private static Unit ReadObjectOrArray(ref Utf8JsonReader reader)
     {
         reader.Skip();
